@@ -1,0 +1,197 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f6f9;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    align-items: flex-start;
+    max-width: 900px;
+    width: 100%;
+}
+
+.card-form, .card-struk {
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+    padding: 30px;
+    flex: 1;
+    min-width: 320px;
+    max-width: 430px;
+}
+
+.teksform {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #1f2937;
+    font-weight: 700;
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    color: #4b5563;
+    margin-bottom: 6px;
+}
+
+.form-group input[type="text"],
+.form-group input[type="number"],
+.form-group select {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 15px;
+    color: #1f2937;
+    background-color: #f9fafb;
+    transition: all 0.3s ease;
+}
+
+/* Efek Fokus Input */
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #10b981;
+    background-color: #ffffff;
+    box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.15);
+}
+
+#submit {
+    width: 100%;
+    padding: 12px;
+    background-color: #10b981;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
+    margin-top: 10px;
+}
+
+#submit:hover {
+    background-color: #059669;
+}
+
+#submit:active {
+    transform: scale(0.98);
+}
+
+
+.card-struk {
+    background: #fffef2; 
+    border-left: 6px solid #02ff4e;
+}
+
+.card-struk h3 {
+    text-align: center;
+    color: #374151;
+    letter-spacing: 1.5px;
+    margin-bottom: 10px;
+}
+
+.struk-line {
+    border-top: 2px dashed #bdf0dc;
+    margin-bottom: 15px;
+}
+
+.struk-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.struk-table td {
+    padding: 7px 0;
+    font-size: 14px;
+    vertical-align: top;
+}
+
+.struk-table td:first-child {
+    font-weight: 600;
+    color: #6b7280;
+    width: 40%;
+}
+
+.row-separator td {
+    border-top: 1px dashed #e5e7eb;
+    padding: 4px 0;
+}
+
+
+.badge {
+    background-color: #2563eb;
+    color: white;
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+
+.struk-total {
+    font-size: 16px;
+    font-weight: bold;
+    color: #111827;
+}
+
+.struk-total td {
+    padding-top: 15px;
+    border-top: 2px solid #374151;
+}
+
+.struk-footer {
+    text-align: center;
+    font-size: 12px;
+    color: #9ca3af;
+    margin-top: 25px;
+    font-style: italic;
+}
+
+/* buat animasi */
+.animate-appear {
+    animation: fadeIn 0.4s ease-out forwards;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* buat yang di hp */
+@media (max-width: 640px) {
+    .container {
+        flex-direction: column;
+        align-items: center;
+    }
+    .card-form, .card-struk {
+        max-width: 100%;
+        width: 100%;
+    }
+}
